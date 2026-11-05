@@ -134,6 +134,7 @@ export const papers: Paper[] = [
     links: [
       { label: 'project', href: '/geometric-bottleneck' },
       { label: 'arXiv', href: 'https://arxiv.org/abs/2608.30725' },
+      { label: 'models', href: 'https://huggingface.co/collections/dnotitia/lrl-calibrated-models' },
     ],
     abstract:
       "The low-resource retrieval gap is not the linear language direction but the EOS hidden state's forward-path trajectory: swapping that single row three blocks before the projector lifts Swahili R@1 from 22.1% to 69.1%.",
