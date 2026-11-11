@@ -46,7 +46,7 @@ export const papers: Paper[] = [
     links: [
       { label: 'project', href: '/ngram-memories' },
       { label: 'arXiv', href: 'https://arxiv.org/abs/2610.21810' },
-      { label: 'model (coming soon)' },
+      { label: 'model', href: 'https://huggingface.co/collections/dnotitia/n-gram-quantization' },
     ],
     abstract:
       'Conditional Program stores each n-gram memory row as a two-bit trellis code plus a norm-restoring scale, decoding only the rows an input requests; it lowers output KL by 41–63% vs. 2-bit RTN and shrinks DeepSeek\'s table from 203 GB to 51 GB.',
