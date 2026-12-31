@@ -112,6 +112,7 @@ export const papers: Paper[] = [
     links: [
       { label: 'project', href: '/cose' },
       { label: 'arXiv', href: 'https://arxiv.org/abs/2611.35672' },
+      { label: 'NeurIPS', href: 'https://neurips.cc/virtual/2026/loc/sydney/poster/149203' },
     ],
     abstract:
       'CoSE leaves the deployed embedding structurally untouched and appends a jointly trained LoRA side channel, so legacy indices stay valid while a single α knob trades general retention for domain retrieval.',
