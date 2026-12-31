@@ -111,7 +111,7 @@ export const papers: Paper[] = [
     year: 2026,
     links: [
       { label: 'project', href: '/cose' },
-      { label: 'arXiv (coming soon)' },
+      { label: 'arXiv', href: 'https://arxiv.org/abs/2611.35672' },
     ],
     abstract:
       'CoSE leaves the deployed embedding structurally untouched and appends a jointly trained LoRA side channel, so legacy indices stay valid while a single α knob trades general retention for domain retrieval.',
