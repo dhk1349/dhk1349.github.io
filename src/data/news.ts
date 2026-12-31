@@ -10,7 +10,7 @@ export const news: NewsItem[] = [
   },
   {
     date: 'Sep 2026',
-    body: 'One paper accepted to <a href="https://neurips.cc/Conferences/2026">NeurIPS 2026</a> — <a href="/cose">CoSE</a>: backward-compatible domain adaptation via complementary subspace expansion. arXiv and code coming soon.',
+    body: 'One paper accepted to <a href="https://neurips.cc/Conferences/2026">NeurIPS 2026</a> — <a href="/cose">CoSE</a>: backward-compatible domain adaptation via complementary subspace expansion. <a href="https://arxiv.org/abs/2611.35672">arXiv preprint</a>. Code coming soon.',
   },
   {
     date: 'Sep 2026',
